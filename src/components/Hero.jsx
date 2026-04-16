@@ -32,7 +32,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: 'easeOut', delay: 0.2 }}
-          style={{ maxWidth: '600px', backgroundColor: 'var(--bg-glass)', padding: '40px', borderRadius: 'var(--border-radius)', backdropFilter: 'blur(10px)' }}
+          className="hero-glass-box"
         >
           <motion.h4 
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5 }}
@@ -41,11 +41,11 @@ const Hero = () => {
             Odontologia Estética High-End
           </motion.h4>
           
-          <h1 className="font-heading" style={{ fontSize: '3.5rem', marginBottom: '20px', color: 'var(--text-main)', letterSpacing: '-1px' }}>
+          <h1 className="font-heading hero-title">
             A Arte da <br/><span className="text-gold">Naturalidade</span> em Facetas de Resina.
           </h1>
           
-          <p style={{ fontSize: '1.1rem', color: 'var(--text-muted)', marginBottom: '40px', fontWeight: 300, lineHeight: 1.8 }}>
+          <p className="hero-paragraph">
             Dra. Ziandra Montenegro, referência em transformar sorrisos com excelência, conforto e harmonia facial perfeita. Recupere sua confiança com um acabamento refinado e luxuoso.
           </p>
           
@@ -53,8 +53,7 @@ const Hero = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             href="https://wa.me/5521999999999" target="_blank" rel="noreferrer" 
-            className="btn btn-primary"
-            style={{ fontSize: '1rem', padding: '18px 40px' }}
+            className="btn btn-primary hero-btn"
           >
             Agendar minha avaliação
           </motion.a>

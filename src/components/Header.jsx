@@ -35,10 +35,10 @@ const Header = () => {
           <img 
             src="https://draziandramontenegro.com.br/wp-content/uploads/2022/09/Logo-Dourada-Transparente-1.png" 
             alt="Dra. Ziandra Montenegro" 
-            style={{ height: scrolled ? '40px' : '50px', transition: 'height 0.4s' }}
+            className={`header-logo ${scrolled ? 'scrolled' : ''}`}
           />
         </a>
-        <a href="https://wa.me/5521999999999" target="_blank" rel="noreferrer" className="btn btn-primary" style={{ padding: '10px 24px', fontSize: '0.85rem' }}>
+        <a href="https://wa.me/5521999999999" target="_blank" rel="noreferrer" className="btn btn-primary header-btn">
           Agendar Avaliação
         </a>
       </div>

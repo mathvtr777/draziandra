@@ -145,3 +145,51 @@ img {
   margin-left: auto;
   margin-right: auto;
 }
+
+/* Responsividade Mobile - Header e Hero */
+.hero-glass-box {
+  max-width: 600px;
+  background-color: var(--bg-glass);
+  padding: 40px;
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(10px);
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  color: var(--text-main);
+  letter-spacing: -1px;
+}
+
+.hero-paragraph {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.header-btn {
+  padding: 10px 24px;
+  font-size: 0.85rem;
+}
+
+.header-logo {
+  height: 50px;
+  transition: height 0.4s;
+}
+
+.header-logo.scrolled {
+  height: 40px;
+}
+
+@media (max-width: 768px) {
+  .hero-glass-box { padding: 25px; margin-top: 50px; }
+  .hero-title { font-size: 2.2rem; line-height: 1.1; }
+  .hero-paragraph { font-size: 1rem; margin-bottom: 25px; }
+  .header-btn { padding: 8px 14px; font-size: 0.70rem; }
+  .header-logo { height: 30px; }
+  .header-logo.scrolled { height: 28px; }
+  .hero-btn { font-size: 0.9rem !important; padding: 14px 25px !important; }
+}
